@@ -1,0 +1,55 @@
+{
+  "version": "2.0.0",
+  "patterns": {
+    "CREDIT_CARD": {
+      "pattern": "\\b(?:4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14}|3[47][0-9]{13}|6(?:011|5[0-9]{2})[0-9]{12})\\b",
+      "description": "Credit card number",
+      "risk_weight": 35,
+      "validate_luhn": true,
+      "context_keywords": ["card", "credit", "payment", "visa", "mastercard", "amex"]
+    },
+    "STUDENT_ID": {
+      "pattern": "\\b\\d{8,15}\\b",
+      "description": "Student ID or registration number",
+      "risk_weight": 1,
+      "validate": "is_likely_nim",
+      "context_keywords": ["nim", "nrp", "student", "mahasiswa", "npm", "nbi"]
+    },
+    "MD5_HASH": {
+      "pattern": "\\b[a-fA-F0-9]{32}\\b",
+      "description": "MD5 hash value",
+      "risk_weight": 2,
+      "context_keywords": ["hash", "md5", "checksum", "digest"]
+    },
+    "API_KEY": {
+      "pattern": "[A-Za-z0-9]{32,40}",
+      "description": "API key or token",
+      "risk_weight": 25,
+      "min_entropy": 4.0,
+      "require_mixed_case": true,
+      "context_keywords": ["api", "key", "token", "secret", "sk-", "pk-"]
+    }
+  },
+  "context_keywords": {
+    "skip_if_present": [
+      "example.com",
+      "test",
+      "dummy",
+      "sample",
+      "placeholder",
+      "your-key",
+      "xxxx"
+    ],
+    "academic_context": [
+      "nim",
+      "nrp",
+      "npm",
+      "student",
+      "mahasiswa",
+      "fakultas",
+      "jurusan",
+      "prodi",
+      "angkatan"
+    ]
+  }
+}

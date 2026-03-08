@@ -1,0 +1,8 @@
+2026-03-08 05:08:59 - file_analyzer - INFO - Environment setup complete
+2026-03-08 05:09:49 - file_analyzer - INFO - Environment setup complete
+2026-03-08 05:09:49 - file_analyzer - INFO - Validating file: C:\Users\rio\Downloads\Compressed\file_analys\QUIS GRAFIKA KOMPUTER.pdf
+2026-03-08 05:09:49 - file_analyzer - INFO - Starting analysis of: C:\Users\rio\Downloads\Compressed\file_analys\QUIS GRAFIKA KOMPUTER.pdf
+2026-03-08 05:09:49 - file_analyzer.core.analyzer - INFO - FileAnalyzer initialized (v2.0.0)
+2026-03-08 05:09:49 - file_analyzer.core.analyzer - INFO - Starting analysis of: C:\Users\rio\Downloads\Compressed\file_analys\QUIS GRAFIKA KOMPUTER.pdf
+2026-03-08 05:09:50 - file_analyzer.core.analyzer - INFO - Analysis completed in 0.45s
+2026-03-08 05:09:50 - file_analyzer - INFO - Analysis completed successfully in 0.47s

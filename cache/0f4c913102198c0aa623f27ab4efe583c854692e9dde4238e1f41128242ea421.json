@@ -1,0 +1,53 @@
+{
+  "file": "C:\\Users\\rio\\Downloads\\Compressed\\file_analys\\QUIS GRAFIKA KOMPUTER.pdf",
+  "name": "QUIS GRAFIKA KOMPUTER.pdf",
+  "size": 3025475,
+  "extension": ".pdf",
+  "timestamp": 1772989749.509358,
+  "findings": [
+    {
+      "type": "STUDENT_ID",
+      "count": 2,
+      "risk_weight": 1,
+      "examples": [
+        "0000000000",
+        "0000000022"
+      ],
+      "description": "Student ID or registration number (low risk, likely academic)"
+    }
+  ],
+  "modules": {
+    "EntropyAnalyzer": {
+      "entropy": 7.997290153549326,
+      "module": "EntropyAnalyzer"
+    },
+    "HashAnalyzer": {
+      "sha256": "0d7f6e3d8eddd8ca286872e7ec5c22afd8abbf0c355d4fc2c09e7833307f55f7",
+      "module": "HashAnalyzer"
+    },
+    "PatternAnalyzer": {
+      "findings": [
+        {
+          "type": "STUDENT_ID",
+          "count": 2,
+          "risk_weight": 1,
+          "examples": [
+            "0000000000",
+            "0000000022"
+          ],
+          "description": "Student ID or registration number (low risk, likely academic)"
+        }
+      ],
+      "module": "PatternAnalyzer"
+    },
+    "BinaryAnalyzer": {
+      "findings": [],
+      "strings_extracted": 37443,
+      "module": "BinaryAnalyzer"
+    }
+  },
+  "risk_score": 1,
+  "risk_level": "LOW",
+  "analysis_time": 0.6508996486663818,
+  "deep_scan": false
+}
